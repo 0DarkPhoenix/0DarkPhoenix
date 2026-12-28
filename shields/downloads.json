@@ -1,15 +1,15 @@
 {
   "vsmarketplace": {
     "extensions": 9,
-    "installs": 7712,
-    "downloads": 9452
+    "installs": 7715,
+    "downloads": 9455
   },
   "modrinth": {
     "projects": 9,
-    "downloads": 511339
+    "downloads": 512454
   },
   "npm": {
     "packages": 1,
-    "downloads": 1843
+    "downloads": 1853
   }
 }
